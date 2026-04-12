@@ -22,19 +22,12 @@ Just a cyberpsycho :) ... and a back end dev who still loves CSS ('_')
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Backend & DevOps
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-## 🎯 Focus Areas
+![C#](https://img.shields.io/badge/C#-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ```javascript
 const elvis = {
-    interests: ["Backend Development", "DevOps", "Ethical Hacking", "Game Development"],
-    currentlyLearning: ["Node.js", "Rust", "Cloud Infrastructure", "C++ and C#"],
+    interests: ["Full Stack Development", "Ethical Hacking", "Game Development"],
+    currentlyLearning: ["Node.js", "Rust", "Cloud Infrastructure" and "C#"],
     futureGoals: ["Contribute to OSS", "Build scalable systems", "Secure the web"],
     askMeAbout: ["APIs", "Security", "System Design", "Game Logic", "UI Designs and Deep CSS"]
 };
@@ -54,7 +47,7 @@ const elvis = {
 
 ## 📫 Connect With Me
 
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/bitpunkxr)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/viii_fn)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:irhayeelvisebah@gmail.com)
 
 ---
